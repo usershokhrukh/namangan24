@@ -1,0 +1,126 @@
+.section2{ 
+  display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  width: 1238px;
+  margin-top: 18px;
+}
+
+.section2_divs {
+  width: 386px;
+  display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+  -webkit-flex-direction: column;
+
+  -ms-flex-direction: column;
+
+  flex-direction: column;
+  gap: 11px;
+}
+
+.title_section2_divs {
+  font-size: 17px;
+  width: 380px;
+  line-height: 100%
+}
+
+.date_section2_divs {
+  font-size: 14px;
+  color: rgba(107, 109, 151, 1);
+}
+
+
+
+.section3 {
+  display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+  -webkit-justify-content: space-between;
+
+  -ms-justify-content: space-between;
+
+  justify-content: space-between;
+  width:1190px;
+  padding: 25px 20px 24px 34px;
+  background-color: rgba(239, 186, 84, 0.18);
+  margin-top: 34px;
+  -webkit-align-items: center;
+
+  -ms-align-items: center;
+
+  align-items: center;
+}
+
+.section3_div1 {
+  display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+  -webkit-align-items: center;
+
+  -ms-align-items: center;
+
+  align-items: center;
+  gap: 17px;
+}
+
+.buttons {
+  padding: 8px 8px 8px 15px;
+  font-size: 20px;
+  font-weight: 500;
+  color: white;
+  border: none;
+  -webkit-border-radius: 5px;
+
+  -moz-border-radius: 5px;
+
+  border-radius: 5px;
+  font-weight: bold;
+  background: linear-gradient(90deg, rgba(254, 92, 40, 1), rgba(255, 139, 54, 0.9));
+}
+
+.section5 {
+  display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+  -webkit-align-items: center;
+
+  -ms-align-items: center;
+
+  align-items: center;
+  gap: 63px;
+  background-color: rgba(246, 246, 249, 1);
+  padding: 37px 20px 0px 19px;
+  width: 1188px;
+  -webkit-border-radius: 5px;
+
+  -moz-border-radius: 5px;
+
+  border-radius: 5px;
+
+}
+
+.section5_div1 {
+  display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+  -webkit-align-items: center;
+
+  -ms-align-items: center;
+
+  align-items: center;
+}
+
+.section5_div1_title {
+  font-size: 24px;
+  color: rgba(41, 80, 147, 1)
+}
+
+.section5_div1_text {
+  font-size: 18px;
+  width: 490px;
+  color: rgba(51, 51, 51, 1);
+  font-weight: bold;
+}

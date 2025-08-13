@@ -1,0 +1,11 @@
+body {
+  display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+  -webkit-justify-content: center;
+
+  -ms-justify-content: center;
+
+  justify-content: center;
+  background-color: rgb(199, 197, 197);
+}

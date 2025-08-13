@@ -1,0 +1,25 @@
+.anchor_header_div2_p {
+  color: rgba(41, 80, 145, 1);
+  font-weight: bold;
+}
+
+.section_section4 {
+  margin-top: 69px;
+
+}
+
+
+.horizont {
+  height: 0.8px;
+  background-color: black;
+  border: none;
+  opacity: 0.1;
+}
+
+.section2_div {
+  display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+  margin-top: 16px; 
+  gap: 20px;
+}
